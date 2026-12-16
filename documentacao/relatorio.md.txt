@@ -1,0 +1,64 @@
+# Relatório — Projeto de Auditoria de Segurança
+
+## 1. Introdução
+
+Este projeto tem como objetivo realizar atividades práticas de auditoria de segurança em um ambiente controlado, utilizando Kali Linux, Metasploitable 2, DVWA e Medusa.
+
+## 2. Ambiente utilizado
+
+- Sistema operacional: Kali Linux
+- Máquina vulnerável: Metasploitable 2
+- Aplicação web: DVWA
+- Ferramenta de testes: Medusa
+- Ferramenta de enumeração: Enum4linux
+- Virtualização: VirtualBox
+- Rede: Host-only
+
+## 3. Atividades realizadas
+
+### 3.1 Configuração do ambiente
+
+Foram configuradas duas máquinas virtuais em uma rede interna controlada para permitir a comunicação e execução dos testes.
+
+### 3.2 Enumeração SMB
+
+Foi utilizada a ferramenta Enum4linux para identificar informações disponíveis no serviço SMB do Metasploitable 2.
+
+Foram identificados usuários e grupos do sistema, incluindo contas locais e grupos de domínio.
+
+### 3.3 Testes com Medusa
+
+Foi utilizada a ferramenta Medusa durante os estudos de autenticação nos serviços FTP e HTTP, com listas de usuários e senhas fictícias criadas para o laboratório.
+
+O resultado detalhado do teste HTTP no DVWA não foi preservado. Portanto, não foi possível confirmar o resultado da autenticação.
+
+### 3.4 DVWA
+
+Foi configurada a aplicação DVWA no nível de segurança Low para estudar vulnerabilidades de autenticação em formulários web.
+
+Também foi confirmada a comunicação entre o Kali Linux e o servidor que hospeda a aplicação.
+
+## 4. Resultados observados
+
+- Comunicação entre as máquinas virtuais confirmada.
+- Serviço web Apache identificado.
+- Aplicação DVWA acessível.
+- Enumeração SMB realizada com identificação de usuários e grupos.
+- Testes com Medusa executados durante as atividades práticas, sem registro completo dos resultados.
+
+## 5. Medidas de prevenção
+
+- Utilizar senhas fortes e exclusivas.
+- Implementar bloqueio temporário após tentativas excessivas de login.
+- Utilizar autenticação multifator.
+- Monitorar tentativas suspeitas de autenticação.
+- Restringir serviços desnecessários.
+- Manter sistemas e aplicações atualizados.
+
+## 6. Conclusão
+
+O projeto permitiu compreender na prática conceitos de auditoria de segurança, enumeração de usuários e testes de autenticação.
+
+As atividades demonstraram a importância de identificar vulnerabilidades e aplicar medidas preventivas para proteger sistemas e aplicações.
+
+Todos os testes foram realizados em ambiente de laboratório controlado.
